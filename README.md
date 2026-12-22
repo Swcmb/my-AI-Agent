@@ -89,4 +89,4 @@ Assistant: 已添加 multiply(a, b) 函数
 
 ## 许可证
 
-MIT License
+MITNC-1.0
